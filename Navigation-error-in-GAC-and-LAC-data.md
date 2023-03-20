@@ -5,7 +5,7 @@ There are a couple of possible reasons for these errors, explained below.
 ## Clock error
 ### Origin of the error and consequences
 
-On the POD series of satellites, the clock onboard the satellite was known to be drifting and become out of sync with actual time, leading in wrong times for each scanline transmitted to earth. Indeed, the timestamp of the line, in combination with the orbital parameters of the satellite, is used on ground to generate the longitude and latitude coordinates for each pixel (among other things). In turn, this leads to an offset of the data in the satellite track direction.
+On the POD series of satellites, the clock onboard the satellite was known to be drifting and become out of sync with actual time, leading in wrong times for each scanline transmitted to earth. Indeed, the timestamp of the line, in combination with the orbital parameters of the satellite, is used on ground to generate the longitude and latitude coordinates for each pixel (among other things). In turn, this leads to an offset of the data in the along-track direction.
 
 Example of part of a pass with effect of the clock error:
 
