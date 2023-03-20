@@ -18,9 +18,9 @@ To remove the navigation offset, we assume first that the navigation on pass is 
 ### Origin of the clock error estimates
 
 The clock error estimates where gathered from bits and pieces available for different sources.
-Noaa bulletins
-University of Miami
-ESA-CCI project
+- Noaa bulletins
+- [University of Miami, Pathfinder project](https://web.archive.org/web/20100704081029/http://www.rsmas.miami.edu:80/groups/rrsl/pathfinder/Processing/proc_app_a.html)
+- ESA-CCI project (Noaa-12)
 
 
 
