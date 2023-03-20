@@ -12,7 +12,7 @@ Example of part of a pass with effect of the clock error:
 ![image](https://user-images.githubusercontent.com/167802/226326730-57314b2c-2c2f-4be4-b9d6-1ca546b6e56e.png)
 
 
-### Remedies for the error on PyGAC
+### Remedies for the error in PyGAC
 
 In order to help remedy this problem, PyGAC is using estimates of the clock error (https://github.com/pytroll/pygac/blob/main/pygac/clock_offsets_converter.py#L27-L245) in time to adjust the longitude and latitude of each pixel back to its intended position.
 
