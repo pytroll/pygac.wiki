@@ -1,4 +1,4 @@
-The GAC and LAC data that PyGAC is handling is sometimes inaccurate in navigation. What this means is that the longitude and latitude coordinates provided for each pixels in the GAC and LAC files can be off by several kilometers in the worst case. This has been seem mostly on the older POD satellite series.
+The GAC and LAC data that PyGAC is handling is sometimes inaccurate in navigation. What this means is that the longitude and latitude coordinates provided for each pixels in the GAC and LAC files can be off by several kilometers in the worst case. This has been seen mostly on the older POD satellite series.
 
 There are a couple of possible reasons for these errors, explained below.
 
@@ -18,7 +18,7 @@ In order to help remedy this problem, PyGAC is using estimates of the clock erro
 
 The clock error values are just available at some times, so we interpolate linearly the clock error between these key times to have an estimate of the clock error at all times.
 
-To remove the navigation offset, we assume first that the navigation on pass is correct relative to the timestamp, ie that if the timestamp had be correct on the satellite clock, then the longitude and latitude would have matched the position of the pixel. With this assumption, we can now use the longitudes and latitudes in the pass and interpolate them (using SLERP https://en.wikipedia.org/wiki/Slerp) base on the corrected timestamp. For the start and end of the swath, when it is not possible to interpolate because the corrected timestamps are outside the range of timestamps in the pass, we use the TLE orbital elements of the swath and pass it on to Pyorbital to compute the longitude and latitude pixels of the swath.
+To remove the navigation offset, we assume first that the navigation on pass is correct relative to the timestamp, i.e. that if the timestamp had been correct on the satellite clock, then the longitude and latitude would have matched the position of the pixel. With this assumption, we can now use the longitudes and latitudes in the pass and interpolate them (using SLERP https://en.wikipedia.org/wiki/Slerp) based on the corrected timestamp. For the start and end of the swath, when it is not possible to interpolate because the corrected timestamps are outside the range of timestamps in the pass, we use the TLE orbital elements of the swath and pass it on to Pyorbital to compute the longitude and latitude pixels of the swath.
 
 Here is the same example as above corrected for the clock error:
 
@@ -29,7 +29,7 @@ Here is the same example as above corrected for the clock error:
 The clock error estimates where gathered from bits and pieces available for different sources.
 - Noaa bulletins
 - [University of Miami, Pathfinder project](https://web.archive.org/web/20100704081029/http://www.rsmas.miami.edu:80/groups/rrsl/pathfinder/Processing/proc_app_a.html)
-- ESA-CCI project (Noaa-12)
+- [ESA-CCI project (NOAA-12)](https://climate.esa.int/media/documents/Cloud_Technical-Report-AVHRR-GAC-FCDR-generation_v1.0.pdf) (section 2.3)
 
 
 
