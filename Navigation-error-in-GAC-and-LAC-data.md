@@ -27,7 +27,7 @@ Here is the same example as above corrected for the clock error:
 ### Origin of the clock error estimates
 
 The clock error estimates where gathered from bits and pieces available for different sources.
-- Noaa bulletins
+- Clock drift files from NOAA, look for them on [this page](https://www.ospo.noaa.gov/Products/ppp/navpage.html)
 - [University of Miami, Pathfinder project](https://web.archive.org/web/20100704081029/http://www.rsmas.miami.edu:80/groups/rrsl/pathfinder/Processing/proc_app_a.html)
 - [ESA-CCI project (NOAA-12)](https://climate.esa.int/media/documents/Cloud_Technical-Report-AVHRR-GAC-FCDR-generation_v1.0.pdf) (section 2.3)
 
