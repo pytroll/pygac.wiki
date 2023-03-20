@@ -1,1 +1,0 @@
-https://github.com/pytroll/pygac/blob/main/pygac/clock_offsets_converter.py#L27-L245
