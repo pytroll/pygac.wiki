@@ -13,3 +13,6 @@
 - [TLE_noaa17.txt](https://github.com/pytroll/pygac/files/14666215/TLE_noaa17.txt)
 - [TLE_noaa18.txt](https://github.com/pytroll/pygac/files/14667034/TLE_noaa18.txt) from 2005-05-20 to 2024-03-17
 - [TLE_noaa19.txt](https://github.com/pytroll/pygac/files/14667006/TLE_noaa19.txt) from 2009-02-06 to 2024-03-17
+- [TLE_metopa.txt](https://github.com/pytroll/pygac/files/14694868/TLE_metopa.txt)
+- [TLE_metopb.txt](https://github.com/pytroll/pygac/files/14694873/TLE_metopb.txt)
+- [TLE_metopc.txt](https://github.com/pytroll/pygac/files/14694888/TLE_metopc.txt)
