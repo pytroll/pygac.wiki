@@ -1,8 +1,9 @@
-- [TLE_tirosn.txt](https://github.com/pytroll/pygac/files/14666181/TLE_tirosn.txt) from 1980-01-03 to 2004-12-31
-- [TLE_noaa6.txt](https://github.com/pytroll/pygac/files/14666189/TLE_noaa6.txt)
-- [TLE_noaa7.txt](https://github.com/pytroll/pygac/files/14666191/TLE_noaa7.txt)
-- [TLE_noaa8.txt](https://github.com/pytroll/pygac/files/14666193/TLE_noaa8.txt)
-- [TLE_noaa9.txt](https://github.com/pytroll/pygac/files/14666197/TLE_noaa9.txt)
+- [TLE_tirosn.txt](https://github.com/pytroll/pygac/files/14754976/TLE_tirosn.txt) full operational lifetime
+- [TLE_noaa5.txt](https://github.com/pytroll/pygac/files/14754989/TLE_noaa5.txt) full operational lifetime
+- [TLE_noaa6.txt](https://github.com/pytroll/pygac/files/14754993/TLE_noaa6.txt) full operational lifetime
+- [TLE_noaa7.txt](https://github.com/pytroll/pygac/files/14754994/TLE_noaa7.txt) full operational lifetime
+- [TLE_noaa8.txt](https://github.com/pytroll/pygac/files/14754995/TLE_noaa8.txt) full operational lifetime
+- [TLE_noaa9.txt](https://github.com/pytroll/pygac/files/14754997/TLE_noaa9.txt) full operational lifetime
 - [TLE_noaa10.txt](https://github.com/pytroll/pygac/files/14666203/TLE_noaa10.txt)
 - [TLE_noaa11.txt](https://github.com/pytroll/pygac/files/14666204/TLE_noaa11.txt)
 - [TLE_noaa12.txt](https://github.com/pytroll/pygac/files/14666208/TLE_noaa12.txt)
