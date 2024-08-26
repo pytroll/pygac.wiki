@@ -1,4 +1,4 @@
-Here are the TLEs we found for the (A)VHRR satellites. The TLEs files are as complete as we possible with the data we have. For the older satellite (noaa 5, noaa 6, tiros-n in particular), the tle epoch are sometimes spaced one week or more unfortunately.
+Here are the TLEs we found for the (A)VHRR satellites. The TLEs files are as complete as we possible with the data we have. For the older satellite (noaa 5, noaa 6, tiros-n in particular), the tle epochs are sometimes spaced one week or more unfortunately.
 
 - [TLE_tirosn.txt](https://github.com/pytroll/pygac/files/14754976/TLE_tirosn.txt) full operational lifetime
 - [TLE_noaa5.txt](https://github.com/pytroll/pygac/files/14754989/TLE_noaa5.txt) full operational lifetime
