@@ -21,7 +21,7 @@ Here are the TLEs we found for the (A)VHRR satellites. The TLEs files are as com
 
 # TAI Fix, 2026-09-09
 
-It was discovered that some records, mainly in noaa9, 10, and 11 were contaminated with epoch expressed in TAI instead of UTC, leading to an offset of 24 to 26 seconds for the incriminated period.
+It was discovered that some records, mainly in noaa9, 10, and 11 were contaminated with epoch expressed in TAI instead of UTC, leading to an offset of 24 to 26 seconds for the incriminated period (1987-1988).
 
 Hence, we have run a script to detect and correct the problematic epochs: 
 [tle_quality.py](https://github.com/user-attachments/files/32235173/tle_quality.py)
