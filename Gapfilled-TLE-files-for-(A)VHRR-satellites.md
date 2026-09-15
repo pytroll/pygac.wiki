@@ -1,5 +1,33 @@
 Here are the TLEs we found for the (A)VHRR satellites. The TLEs files are as complete as we possible with the data we have. For the older satellite (noaa 5, noaa 6, tiros-n in particular), the tle epochs are sometimes spaced one week or more unfortunately.
 
+- [TLE_metopa.txt](https://github.com/user-attachments/files/32183111/TLE_metopa.txt)
+- [TLE_metopb.txt](https://github.com/user-attachments/files/32183119/TLE_metopb.txt)
+- [TLE_metopc.txt](https://github.com/user-attachments/files/32183121/TLE_metopc.txt)
+- [TLE_noaa5.txt](https://github.com/user-attachments/files/32014373/TLE_noaa5.txt)
+- [TLE_noaa6.txt](https://github.com/user-attachments/files/32014374/TLE_noaa6.txt)
+- [TLE_noaa7.txt](https://github.com/user-attachments/files/32014376/TLE_noaa7.txt)
+- [TLE_noaa8.txt](https://github.com/user-attachments/files/32014377/TLE_noaa8.txt)
+- [TLE_noaa9.txt](https://github.com/user-attachments/files/32014378/TLE_noaa9.txt)
+- [TLE_noaa10.txt](https://github.com/user-attachments/files/32014379/TLE_noaa10.txt)
+- [TLE_noaa11.txt](https://github.com/user-attachments/files/32014381/TLE_noaa11.txt)
+- [TLE_noaa12.txt](https://github.com/user-attachments/files/32014382/TLE_noaa12.txt)
+- [TLE_noaa14.txt](https://github.com/user-attachments/files/32014384/TLE_noaa14.txt)
+- [TLE_noaa15.txt](https://github.com/user-attachments/files/32014386/TLE_noaa15.txt)
+- [TLE_noaa16.txt](https://github.com/user-attachments/files/32183128/TLE_noaa16.txt)
+- [TLE_noaa17.txt](https://github.com/user-attachments/files/32014389/TLE_noaa17.txt)
+- [TLE_noaa18.txt](https://github.com/user-attachments/files/32014390/TLE_noaa18.txt)
+- [TLE_noaa19.txt](https://github.com/user-attachments/files/32014391/TLE_noaa19.txt)
+- [TLE_tirosn.txt](https://github.com/user-attachments/files/32014392/TLE_tirosn.txt)
+
+# TAI Fix, 2026-09-09
+
+It was discovered that some records, mainly in noaa9, 10, and 11 were contaminated with epoch expressed in TAI instead of UTC, leading to an offset of 24 to 26 seconds for the incriminated period.
+
+Hence, we have run a script to detect and correct the problematic epochs: 
+[tle_quality.py](https://github.com/user-attachments/files/32235173/tle_quality.py)
+
+# Legacy versions
+
 - [TLE_tirosn.txt](https://github.com/pytroll/pygac/files/14754976/TLE_tirosn.txt) full operational lifetime
 - [TLE_noaa5.txt](https://github.com/pytroll/pygac/files/14754989/TLE_noaa5.txt) full operational lifetime
 - [TLE_noaa6.txt](https://github.com/pytroll/pygac/files/14754993/TLE_noaa6.txt) full operational lifetime
@@ -19,25 +47,4 @@ Here are the TLEs we found for the (A)VHRR satellites. The TLEs files are as com
 - [TLE_metopb.txt](https://github.com/pytroll/pygac/files/14694873/TLE_metopb.txt)
 - [TLE_metopc.txt](https://github.com/pytroll/pygac/files/14694888/TLE_metopc.txt)
 
-
-# Repaired versions, 2026-09-09
-
-- [TLE_metopa.txt](https://github.com/user-attachments/files/32183111/TLE_metopa.txt)
-- [TLE_metopb.txt](https://github.com/user-attachments/files/32183119/TLE_metopb.txt)
-- [TLE_metopc.txt](https://github.com/user-attachments/files/32183121/TLE_metopc.txt)
-- [TLE_noaa5.txt](https://github.com/user-attachments/files/32014373/TLE_noaa5.txt)
-- [TLE_noaa6.txt](https://github.com/user-attachments/files/32014374/TLE_noaa6.txt)
-- [TLE_noaa7.txt](https://github.com/user-attachments/files/32014376/TLE_noaa7.txt)
-- [TLE_noaa8.txt](https://github.com/user-attachments/files/32014377/TLE_noaa8.txt)
-- [TLE_noaa9.txt](https://github.com/user-attachments/files/32014378/TLE_noaa9.txt)
-- [TLE_noaa10.txt](https://github.com/user-attachments/files/32014379/TLE_noaa10.txt)
-- [TLE_noaa11.txt](https://github.com/user-attachments/files/32014381/TLE_noaa11.txt)
-- [TLE_noaa12.txt](https://github.com/user-attachments/files/32014382/TLE_noaa12.txt)
-- [TLE_noaa14.txt](https://github.com/user-attachments/files/32014384/TLE_noaa14.txt)
-- [TLE_noaa15.txt](https://github.com/user-attachments/files/32014386/TLE_noaa15.txt)
-- [TLE_noaa16.txt](https://github.com/user-attachments/files/32183128/TLE_noaa16.txt)
-- [TLE_noaa17.txt](https://github.com/user-attachments/files/32014389/TLE_noaa17.txt)
-- [TLE_noaa18.txt](https://github.com/user-attachments/files/32014390/TLE_noaa18.txt)
-- [TLE_noaa19.txt](https://github.com/user-attachments/files/32014391/TLE_noaa19.txt)
-- [TLE_tirosn.txt](https://github.com/user-attachments/files/32014392/TLE_tirosn.txt)
 
