@@ -3,13 +3,13 @@ Here are the TLEs we found for the (A)VHRR satellites. The TLEs files are as com
 - [TLE_metopa.txt](https://github.com/user-attachments/files/32183111/TLE_metopa.txt)
 - [TLE_metopb.txt](https://github.com/user-attachments/files/32183119/TLE_metopb.txt)
 - [TLE_metopc.txt](https://github.com/user-attachments/files/32183121/TLE_metopc.txt)
-- [TLE_noaa5.txt](https://github.com/user-attachments/files/32014373/TLE_noaa5.txt)
-- [TLE_noaa6.txt](https://github.com/user-attachments/files/32014374/TLE_noaa6.txt)
-- [TLE_noaa7.txt](https://github.com/user-attachments/files/32014376/TLE_noaa7.txt)
-- [TLE_noaa8.txt](https://github.com/user-attachments/files/32014377/TLE_noaa8.txt)
-- [TLE_noaa9.txt](https://github.com/user-attachments/files/32014378/TLE_noaa9.txt)
-- [TLE_noaa10.txt](https://github.com/user-attachments/files/32014379/TLE_noaa10.txt)
-- [TLE_noaa11.txt](https://github.com/user-attachments/files/32014381/TLE_noaa11.txt)
+- [TLE_noaa5.txt](https://github.com/user-attachments/files/32867034/TLE_noaa5.txt)
+- [TLE_noaa6.txt](https://github.com/user-attachments/files/32867031/TLE_noaa6.txt)
+- [TLE_noaa7.txt](https://github.com/user-attachments/files/32867028/TLE_noaa7.txt)
+- [TLE_noaa8.txt](https://github.com/user-attachments/files/32867019/TLE_noaa8.txt)
+- [TLE_noaa9.txt](https://github.com/user-attachments/files/32867018/TLE_noaa9.txt)
+- [TLE_noaa10.txt](https://github.com/user-attachments/files/32867014/TLE_noaa10.txt)
+- [TLE_noaa11.txt](https://github.com/user-attachments/files/32867011/TLE_noaa11.txt)
 - [TLE_noaa12.txt](https://github.com/user-attachments/files/32014382/TLE_noaa12.txt)
 - [TLE_noaa14.txt](https://github.com/user-attachments/files/32014384/TLE_noaa14.txt)
 - [TLE_noaa15.txt](https://github.com/user-attachments/files/32014386/TLE_noaa15.txt)
@@ -18,6 +18,10 @@ Here are the TLEs we found for the (A)VHRR satellites. The TLEs files are as com
 - [TLE_noaa18.txt](https://github.com/user-attachments/files/32014390/TLE_noaa18.txt)
 - [TLE_noaa19.txt](https://github.com/user-attachments/files/32014391/TLE_noaa19.txt)
 - [TLE_tirosn.txt](https://github.com/user-attachments/files/32014392/TLE_tirosn.txt)
+
+# Addition of synthetic TLEs build from TBUS, 2026-09-29
+
+In order to reduce gaps in the tle archives, that is periods without any TLEs at all, we decided to generate synthetic TLEs from TBUS  files. Using converted TBUS elements, plus interpolating the mean motion and drag from the surrounding TLEs, we create 61 synthetic TLEs, split between NOAA-9 (30), NOAA-6 (25) and NOAA-8 (6).
 
 # TAI Fix, 2026-09-09
 
